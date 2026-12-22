@@ -4,7 +4,9 @@ Motor funcional de procesamiento, análisis y alertas de flujos de datos logíst
 implementado en **Python 3.10+** bajo el patrón arquitectónico **Functional Core / Imperative Shell**
 (enfoque *Grokking Simplicity*).
 
-**Universidad:** UPSE — FACSISTEL · Carrera de Software · Programación Funcional (5.° semestre)  
+**Universidad:** UPSE — FACSISTEL · Carrera de Software · Programación Funcional (5/2 · Período 2026-2)  
+**Docente:** Ing. Carlos Eduardo Muñoz Mendoza  
+**Integrantes:** Jeremy José González Loor, Nayeli Tatiana Ortega Matias  
 **Actividad:** Unidad 5 · Entrega Parcial 1: Especificación y Arquitectura Funcional (10 h AA)
 
 ---
