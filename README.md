@@ -18,7 +18,8 @@ agregador-logistico-fp/
 ├── README.md                              # Descripción, arquitectura y cómo ejecutar
 ├── pyproject.toml                         # Dependencias y configuración pytest/mypy
 ├── docs/
-│   └── arquitectura_entrega1.md           # Informe completo listo para exportar a PDF
+│   ├── U5_Entrega1_Gonzalez_Loor_Jeremy_Ortega_Matias_Nayeli_Arquitectura.pdf # Informe final (Entrega Parcial 1)
+│   └── arquitectura_entrega1.md           # Especificación técnica en Markdown
 ├── data/
 │   └── muestra_envios.json                # Los 10 registros de prueba inicial
 ├── src/

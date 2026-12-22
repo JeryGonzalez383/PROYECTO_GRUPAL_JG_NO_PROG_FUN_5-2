@@ -11,7 +11,7 @@
 - **Semestre / Período:** 5/2 · 2026-2
 - **Fecha:** 21 de diciembre de 2026
 - **Repositorio Git:** [https://github.com/JeryGonzalez383/PROYECTO_GRUPAL_JG_NO_PROG_FUN_5-2](https://github.com/JeryGonzalez383/PROYECTO_GRUPAL_JG_NO_PROG_FUN_5-2)
-- **Archivo de entrega final:** `docs/U5_Entrega1_ApellidoNombre_Arquitectura.pdf`
+- **Archivo de entrega final:** `docs/U5_Entrega1_Gonzalez_Loor_Jeremy_Ortega_Matias_Nayeli_Arquitectura.pdf`
 
 ---
 
