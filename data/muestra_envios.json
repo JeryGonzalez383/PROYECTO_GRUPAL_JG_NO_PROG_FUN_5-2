@@ -1,0 +1,112 @@
+[
+  {
+    "tracking_id": "ENV-1001",
+    "fuente": "carrier_a_csv",
+    "sku": "SKU-LAP-01",
+    "estado": "en_transito",
+    "eta_utc": "2026-12-20T18:00:00Z",
+    "actual_utc": "2026-12-20T17:40:00Z",
+    "peso_kg": 2.4,
+    "monto": 850.0,
+    "moneda": "USD"
+  },
+  {
+    "tracking_id": "ENV-1002",
+    "fuente": "api_hub_ec",
+    "sku": "SKU-TEC-09",
+    "estado": "entregado",
+    "eta_utc": "2026-12-20T15:00:00Z",
+    "actual_utc": "2026-12-20T14:55:00Z",
+    "peso_kg": 0.8,
+    "monto": 45.0,
+    "moneda": "USD"
+  },
+  {
+    "tracking_id": "ENV-1003",
+    "fuente": "carrier_b_json",
+    "sku": "SKU-AUD-12",
+    "estado": "en_transito",
+    "eta_utc": "2026-12-19T12:00:00Z",
+    "actual_utc": "2026-12-21T10:30:00Z",
+    "peso_kg": 1.1,
+    "monto": 120.0,
+    "moneda": "USD"
+  },
+  {
+    "tracking_id": "ENV-1004",
+    "fuente": "carrier_a_csv",
+    "sku": "SKU-CAM-04",
+    "estado": "aduana",
+    "eta_utc": "2026-12-21T09:00:00Z",
+    "actual_utc": "2026-12-21T20:15:00Z",
+    "peso_kg": 5.0,
+    "monto": 610.0,
+    "moneda": "USD"
+  },
+  {
+    "tracking_id": "ENV-1005",
+    "fuente": "api_hub_ec",
+    "sku": "SKU-MON-02",
+    "estado": "cancelado",
+    "eta_utc": "2026-12-22T16:00:00Z",
+    "actual_utc": null,
+    "peso_kg": 6.2,
+    "monto": 320.0,
+    "moneda": "USD"
+  },
+  {
+    "tracking_id": "ENV-1006",
+    "fuente": "carrier_b_json",
+    "sku": "SKU-CAB-77",
+    "estado": "entregado",
+    "eta_utc": "2026-12-21T14:00:00Z",
+    "actual_utc": "2026-12-21T16:45:00Z",
+    "peso_kg": 0.3,
+    "monto": 15.0,
+    "moneda": "USD"
+  },
+  {
+    "tracking_id": "ENV-1007",
+    "fuente": "carrier_a_csv",
+    "sku": "SKU-SSD-05",
+    "estado": "en_transito",
+    "eta_utc": "fecha_invalida",
+    "actual_utc": "2026-12-21T11:00:00Z",
+    "peso_kg": 0.2,
+    "monto": 95.0,
+    "moneda": "USD"
+  },
+  {
+    "tracking_id": "ENV-1008",
+    "fuente": "api_hub_ec",
+    "sku": "SKU-IMP-03",
+    "estado": "en_transito",
+    "eta_utc": "2026-12-22T10:00:00Z",
+    "actual_utc": "2026-12-21T18:00:00Z",
+    "peso_kg": -1.5,
+    "monto": 210.0,
+    "moneda": "USD"
+  },
+  {
+    "tracking_id": "ENV-1009",
+    "fuente": "carrier_b_json",
+    "sku": "SKU-TEC-09",
+    "estado": "en_transito",
+    "eta_utc": "2026-12-20T20:00:00Z",
+    "actual_utc": "2026-12-21T19:00:00Z",
+    "peso_kg": 0.8,
+    "monto": 45.0,
+    "moneda": "USD"
+  },
+  {
+    "tracking_id": "ENV-1010",
+    "fuente": "carrier_a_csv",
+    "sku": "SKU-LAP-01",
+    "estado": "entregado",
+    "eta_utc": "2026-12-21T12:00:00Z",
+    "actual_utc": "2026-12-21T11:50:00Z",
+    "peso_kg": 2.4,
+    "monto": 850.0,
+    "moneda": "USD"
+  }
+]
